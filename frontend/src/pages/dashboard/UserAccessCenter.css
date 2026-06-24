@@ -1,0 +1,117 @@
+.user-access-center {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.uac-hero {
+  background: linear-gradient(140deg, #312e81 0%, #6d28d9 55%, #8b5cf6 100%);
+  color: #fff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 12px 24px rgba(49, 46, 129, 0.28);
+}
+
+.uac-hero h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.8rem;
+}
+
+.uac-hero p {
+  margin: 0;
+  opacity: 0.92;
+}
+
+.uac-role {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.uac-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.uac-card {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #ddd6fe;
+  padding: 1.2rem;
+  box-shadow: 0 6px 18px rgba(109, 40, 217, 0.08);
+}
+
+.uac-card h3 {
+  margin: 0 0 0.75rem;
+  color: #4c1d95;
+}
+
+.uac-card ul {
+  margin: 0;
+  padding-left: 1rem;
+  display: grid;
+  gap: 0.5rem;
+  color: #4b5563;
+}
+
+.uac-action-list {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.uac-permission-link {
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #ddd6fe;
+  border-radius: 10px;
+  background: #faf5ff;
+  color: #4c1d95;
+  font-weight: 600;
+}
+
+.uac-permission-link:hover {
+  background: #ede9fe;
+  border-color: #c4b5fd;
+}
+
+.uac-card-muted {
+  background: #faf5ff;
+}
+
+.uac-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.uac-action {
+  text-decoration: none;
+  background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%);
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+}
+
+.uac-action.secondary {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+@media (max-width: 640px) {
+  .uac-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+}

@@ -1,0 +1,112 @@
+.security-center {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.security-header {
+  background: linear-gradient(135deg, #111827 0%, #1e40af 55%, #0ea5e9 100%);
+  color: #fff;
+  border-radius: 14px;
+  padding: 1.2rem 1.4rem;
+}
+
+.security-header h1 {
+  margin: 0 0 0.35rem;
+}
+
+.security-header p {
+  margin: 0;
+  opacity: 0.92;
+}
+
+.security-toolbar {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.security-toolbar select {
+  padding: 0.55rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid #c7d2fe;
+}
+
+.security-empty {
+  background: #fff;
+  border: 1px dashed #c7d2fe;
+  border-radius: 10px;
+  padding: 1.2rem;
+  color: #475569;
+}
+
+.security-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.security-card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #dbeafe;
+  padding: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.security-card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.security-card-head p {
+  margin: 0.3rem 0 0;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.security-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  font-size: 0.82rem;
+  color: #475569;
+}
+
+.security-card textarea {
+  min-height: 84px;
+  border-radius: 8px;
+  border: 1px solid #dbeafe;
+  padding: 0.65rem;
+  resize: vertical;
+}
+
+.security-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.incident-badge {
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.incident-badge.open {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.incident-badge.acknowledged {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.incident-badge.resolved {
+  background: #dcfce7;
+  color: #166534;
+}
